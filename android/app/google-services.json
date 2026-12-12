@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "855591036402",
+    "project_id": "lobokoapp",
+    "storage_bucket": "lobokoapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855591036402:android:e7167662f69c8a16c1376b",
+        "android_client_info": {
+          "package_name": "com.loboko.loboko"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCWYjcyIjSmqD_Q6Bm1pEES3ajZomzS214"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
